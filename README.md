@@ -1,6 +1,6 @@
 ## Hi there 👋 It's me Amal Saju
 
-Django Developer 
+Python Django Developer 
 <img align="right" width="320" height="220" src="https://2gc.ru/assets/Images/django_dev.gif">
 - 🌱 As a Python/Django Developer with hands-on experience in web application development, I focus on building scalable and user-friendly applications that solve real-world challenges. My technical foundation in computer science, backed by a Bachelor’s degree and various certifications, has equipped me to deliver impactful solutions in full-stack development.
 - Social Presence
